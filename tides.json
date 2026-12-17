@@ -2,28 +2,8 @@
   "source": "https://www.tidetime.org/north-america/canada/nova-scotia.htm",
   "location": "Nova Scotia",
   "timezone": "America/Halifax",
-  "updated_utc": "2026-12-16T21:02:48.450197+00:00",
+  "updated_utc": "2026-12-17T05:49:55.615825+00:00",
   "tides": [
-    {
-      "type": "High",
-      "time": "12:23am",
-      "height_m": 1.62
-    },
-    {
-      "type": "Low",
-      "time": "7:03am",
-      "height_m": 0.68
-    },
-    {
-      "type": "High",
-      "time": "12:24pm",
-      "height_m": 1.48
-    },
-    {
-      "type": "Low",
-      "time": "7:03pm",
-      "height_m": 0.48
-    },
     {
       "type": "High",
       "time": "1:05am",
@@ -138,6 +118,26 @@
       "type": "High",
       "time": "6:37pm",
       "height_m": 1.64
+    },
+    {
+      "type": "Low",
+      "time": "12:46am",
+      "height_m": 0.44
+    },
+    {
+      "type": "High",
+      "time": "6:41am",
+      "height_m": 1.94
+    },
+    {
+      "type": "Low",
+      "time": "1:35pm",
+      "height_m": 0.06
+    },
+    {
+      "type": "High",
+      "time": "7:32pm",
+      "height_m": 1.72
     }
   ]
 }
