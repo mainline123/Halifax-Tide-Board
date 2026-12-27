@@ -3,9 +3,9 @@
   "weather_location": "Halifax",
   "weather_region": "Halifax Metro and Halifax County West",
   "source": "Environment and Climate Change Canada",
-  "updated_utc": "2026-12-27T05:42:39.565316+00:00",
+  "updated_utc": "2026-12-27T13:13:47.414204+00:00",
   "weather": {
-    "lastUpdated": "2026-12-27T05:04:30Z",
+    "lastUpdated": "2026-12-27T13:02:42Z",
     "identifier": "ns-19",
     "name": {
       "en": "Halifax",
@@ -22,12 +22,12 @@
     "currentConditions": {
       "iconCode": {
         "format": "gif",
-        "value": 33,
-        "url": "https://weather.gc.ca/weathericons/33.gif"
+        "value": 2,
+        "url": "https://weather.gc.ca/weathericons/02.gif"
       },
       "timestamp": {
-        "en": "2026-12-27T05:00:00Z",
-        "fr": "2026-12-27T05:00:00Z"
+        "en": "2026-12-27T13:00:00Z",
+        "fr": "2026-12-27T13:00:00Z"
       },
       "relativeHumidity": {
         "units": {
@@ -39,8 +39,8 @@
           "fr": 100
         },
         "value": {
-          "en": 89,
-          "fr": 89
+          "en": 100,
+          "fr": 100
         }
       },
       "wind": {
@@ -58,8 +58,8 @@
             "fr": 100
           },
           "value": {
-            "en": 16,
-            "fr": 16
+            "en": 12,
+            "fr": 12
           }
         },
         "direction": {
@@ -82,8 +82,8 @@
             "fr": 100
           },
           "value": {
-            "en": 209.0,
-            "fr": 209.0
+            "en": 206.0,
+            "fr": 206.0
           }
         }
       },
@@ -97,8 +97,8 @@
           "fr": "kPa"
         },
         "change": {
-          "en": 0.13,
-          "fr": 0.13
+          "en": 0.11,
+          "fr": 0.11
         },
         "tendency": {
           "en": "rising",
@@ -109,8 +109,8 @@
           "fr": 100
         },
         "value": {
-          "en": 102.5,
-          "fr": 102.5
+          "en": 102.7,
+          "fr": 102.7
         }
       },
       "temperature": {
@@ -127,8 +127,8 @@
           "fr": 100
         },
         "value": {
-          "en": 3.9,
-          "fr": 3.9
+          "en": 3.4,
+          "fr": 3.4
         }
       },
       "dewpoint": {
@@ -145,8 +145,8 @@
           "fr": 100
         },
         "value": {
-          "en": 2.3,
-          "fr": 2.3
+          "en": 3.4,
+          "fr": 3.4
         }
       },
       "station": {
@@ -168,14 +168,14 @@
         }
       },
       "condition": {
-        "en": "Mostly Cloudy",
-        "fr": "Généralement nuageux"
+        "en": "Partly Cloudy",
+        "fr": "Partiellement nuageux"
       }
     },
     "forecastGroup": {
       "timestamp": {
-        "en": "2026-12-26T21:16:00Z",
-        "fr": "2026-12-26T21:16:00Z"
+        "en": "2026-12-27T09:00:00Z",
+        "fr": "2026-12-27T09:00:00Z"
       },
       "regionalNormals": {
         "textSummary": {
@@ -225,150 +225,23 @@
         {
           "abbreviatedForecast": {
             "textSummary": {
-              "en": "Partly cloudy",
-              "fr": "Partiellement nuageux"
+              "en": "Mainly sunny",
+              "fr": "Généralement ensoleillé"
             },
             "icon": {
               "format": "gif",
-              "value": 32,
-              "url": "https://weather.gc.ca/weathericons/32.gif"
+              "value": 1,
+              "url": "https://weather.gc.ca/weathericons/01.gif"
             }
           },
           "cloudPrecip": {
-            "en": "Increasing cloudiness this evening. Clearing before morning.",
-            "fr": "Ennuagement ce soir. Dégagement en fin de nuit."
+            "en": "Sunny. Becoming a mix of sun and cloud this afternoon.",
+            "fr": "Ensoleillé. Devenant alternance de soleil et de nuages cet après-midi."
           },
           "period": {
             "textForecastName": {
-              "en": "Tonight",
-              "fr": "Ce soir et cette nuit"
-            },
-            "value": {
-              "en": "Saturday night",
-              "fr": "ce soir et cette nuit"
-            }
-          },
-          "textSummary": {
-            "en": "Increasing cloudiness this evening. Clearing before morning. Wind southwest 20 km/h. Low zero.",
-            "fr": "Ennuagement ce soir. Dégagement en fin de nuit. Vents du sud-ouest de 20 km/h. Minimum zéro."
-          },
-          "relativeHumidity": {
-            "units": {
-              "en": "%",
-              "fr": "%"
-            },
-            "value": {
-              "en": 85,
-              "fr": 85
-            }
-          },
-          "temperatures": {
-            "textSummary": {
-              "en": "Low zero.",
-              "fr": "Minimum zéro."
-            },
-            "temperature": [
-              {
-                "unitType": {
-                  "en": "metric",
-                  "fr": "metric"
-                },
-                "units": {
-                  "en": "C",
-                  "fr": "C"
-                },
-                "class": {
-                  "en": "low",
-                  "fr": "low"
-                },
-                "value": {
-                  "en": 0,
-                  "fr": 0
-                }
-              }
-            ]
-          },
-          "winds": {
-            "textSummary": {
-              "en": "Wind southwest 20 km/h.",
-              "fr": "Vents du sud-ouest de 20 km/h."
-            },
-            "periods": [
-              {
-                "index": {
-                  "en": 1,
-                  "fr": 1
-                },
-                "rank": {
-                  "en": "major",
-                  "fr": "major"
-                },
-                "speed": {
-                  "unitType": {
-                    "en": "metric",
-                    "fr": "metric"
-                  },
-                  "units": {
-                    "en": "km/h",
-                    "fr": "km/h"
-                  },
-                  "value": {
-                    "en": 20,
-                    "fr": 20
-                  }
-                },
-                "gust": {
-                  "unitType": {
-                    "en": "metric",
-                    "fr": "metric"
-                  },
-                  "units": {
-                    "en": "km/h",
-                    "fr": "km/h"
-                  },
-                  "value": {
-                    "en": 0,
-                    "fr": 0
-                  }
-                },
-                "direction": {
-                  "en": "SW",
-                  "fr": "SO"
-                },
-                "bearing": {
-                  "units": {
-                    "en": "degrees",
-                    "fr": "degrees"
-                  },
-                  "value": {
-                    "en": 22,
-                    "fr": 22
-                  }
-                }
-              }
-            ]
-          }
-        },
-        {
-          "abbreviatedForecast": {
-            "textSummary": {
-              "en": "A mix of sun and cloud",
-              "fr": "Alternance de soleil et de nuages"
-            },
-            "icon": {
-              "format": "gif",
-              "value": 2,
-              "url": "https://weather.gc.ca/weathericons/02.gif"
-            }
-          },
-          "cloudPrecip": {
-            "en": "A mix of sun and cloud.",
-            "fr": "Alternance de soleil et de nuages."
-          },
-          "period": {
-            "textForecastName": {
-              "en": "Sunday",
-              "fr": "Dimanche"
+              "en": "Today",
+              "fr": "Aujourd'hui"
             },
             "value": {
               "en": "Sunday",
@@ -376,8 +249,8 @@
             }
           },
           "textSummary": {
-            "en": "A mix of sun and cloud. Wind southwest 20 km/h becoming light in the afternoon. High 8. UV index 1 or low.",
-            "fr": "Alternance de soleil et de nuages. Vents du sud-ouest de 20 km/h devenant légers en après-midi. Maximum 8. Indice UV de 1 ou bas."
+            "en": "Sunny. Becoming a mix of sun and cloud this afternoon. Wind southwest 20 km/h becoming light this afternoon. High 8. UV index 1 or low.",
+            "fr": "Ensoleillé. Devenant alternance de soleil et de nuages cet après-midi. Vents du sud-ouest de 20 km/h devenant légers cet après-midi. Maximum 8. Indice UV de 1 ou bas."
           },
           "relativeHumidity": {
             "units": {
@@ -431,8 +304,8 @@
           },
           "winds": {
             "textSummary": {
-              "en": "Wind southwest 20 km/h becoming light in the afternoon.",
-              "fr": "Vents du sud-ouest de 20 km/h devenant légers en après-midi."
+              "en": "Wind southwest 20 km/h becoming light this afternoon.",
+              "fr": "Vents du sud-ouest de 20 km/h devenant légers cet après-midi."
             },
             "periods": [
               {
@@ -545,32 +418,32 @@
         {
           "abbreviatedForecast": {
             "textSummary": {
-              "en": "Increasing cloudiness",
-              "fr": "Ennuagement"
+              "en": "Partly cloudy",
+              "fr": "Partiellement nuageux"
             },
             "icon": {
               "format": "gif",
-              "value": 34,
-              "url": "https://weather.gc.ca/weathericons/34.gif"
+              "value": 32,
+              "url": "https://weather.gc.ca/weathericons/32.gif"
             }
           },
           "cloudPrecip": {
-            "en": "Increasing cloudiness.",
-            "fr": "Ennuagement."
+            "en": "Partly cloudy.",
+            "fr": "Partiellement nuageux."
           },
           "period": {
             "textForecastName": {
-              "en": "Sunday night",
-              "fr": "Dimanche soir et nuit"
+              "en": "Tonight",
+              "fr": "Ce soir et cette nuit"
             },
             "value": {
               "en": "Sunday night",
-              "fr": "dimanche soir et nuit"
+              "fr": "ce soir et cette nuit"
             }
           },
           "textSummary": {
-            "en": "Increasing cloudiness. Fog patches developing in the evening. Low zero.",
-            "fr": "Ennuagement. Nappes de brouillard se formant en soirée. Minimum zéro."
+            "en": "Partly cloudy. Fog patches developing near midnight. Low zero except plus 4 along parts of the coast.",
+            "fr": "Partiellement nuageux. Nappes de brouillard se formant vers minuit. Minimum zéro sauf plus 4 dans certain secteurs le long de la côte."
           },
           "relativeHumidity": {
             "units": {
@@ -578,14 +451,14 @@
               "fr": "%"
             },
             "value": {
-              "en": 100,
-              "fr": 100
+              "en": 95,
+              "fr": 95
             }
           },
           "temperatures": {
             "textSummary": {
-              "en": "Low zero.",
-              "fr": "Minimum zéro."
+              "en": "Low zero except plus 4 along parts of the coast.",
+              "fr": "Minimum zéro sauf plus 4 dans certain secteurs le long de la côte."
             },
             "temperature": [
               {
@@ -610,8 +483,8 @@
           },
           "visibility": {
             "textSummary": {
-              "en": "Fog patches developing in the evening.",
-              "fr": "Nappes de brouillard se formant en soirée."
+              "en": "Fog patches developing near midnight.",
+              "fr": "Nappes de brouillard se formant vers minuit."
             },
             "cause": "other"
           },
@@ -675,18 +548,18 @@
         {
           "abbreviatedForecast": {
             "textSummary": {
-              "en": "A mix of sun and cloud",
-              "fr": "Alternance de soleil et de nuages"
+              "en": "Chance of showers",
+              "fr": "Possibilité d'averses"
             },
             "icon": {
               "format": "gif",
-              "value": 2,
-              "url": "https://weather.gc.ca/weathericons/02.gif"
+              "value": 6,
+              "url": "https://weather.gc.ca/weathericons/06.gif"
             }
           },
           "cloudPrecip": {
-            "en": "A mix of sun and cloud.",
-            "fr": "Alternance de soleil et de nuages."
+            "en": "A mix of sun and cloud. Becoming cloudy near noon. 60 percent chance of showers late in the afternoon.",
+            "fr": "Alternance de soleil et de nuages. Devenant nuageux en mi-journée. 60 pour cent de probabilité d'averses tard en après-midi."
           },
           "period": {
             "textForecastName": {
@@ -699,8 +572,26 @@
             }
           },
           "textSummary": {
-            "en": "A mix of sun and cloud. High plus 5.",
-            "fr": "Alternance de soleil et de nuages. Maximum plus 5."
+            "en": "A mix of sun and cloud. Becoming cloudy near noon. 60 percent chance of showers late in the afternoon. Fog patches dissipating in the morning. Wind becoming east 20 km/h gusting to 40 in the morning then increasing to 40 gusting to 60 late in the afternoon. High 7. UV index 1 or low.",
+            "fr": "Alternance de soleil et de nuages. Devenant nuageux en mi-journée. 60 pour cent de probabilité d'averses tard en après-midi. Nappes de brouillard se dissipant le matin. Vents devenant d'est à 20 km/h avec rafales à 40 le matin puis augmentant à 40 avec rafales à 60 tard en après-midi. Maximum 7. Indice UV de 1 ou bas."
+          },
+          "precipitation": {
+            "precipPeriods": [
+              {
+                "start": {
+                  "en": 45,
+                  "fr": 45
+                },
+                "end": {
+                  "en": 46,
+                  "fr": 46
+                },
+                "value": {
+                  "en": "rain",
+                  "fr": "pluie"
+                }
+              }
+            ]
           },
           "relativeHumidity": {
             "units": {
@@ -708,14 +599,14 @@
               "fr": "%"
             },
             "value": {
-              "en": 95,
-              "fr": 95
+              "en": 75,
+              "fr": 75
             }
           },
           "temperatures": {
             "textSummary": {
-              "en": "High plus 5.",
-              "fr": "Maximum plus 5."
+              "en": "High 7.",
+              "fr": "Maximum 7."
             },
             "temperature": [
               {
@@ -732,8 +623,193 @@
                   "fr": "high"
                 },
                 "value": {
-                  "en": 5,
-                  "fr": 5
+                  "en": 7,
+                  "fr": 7
+                }
+              }
+            ]
+          },
+          "uv": {
+            "category": {
+              "en": "low",
+              "fr": "bas"
+            },
+            "textSummary": {
+              "en": "UV index 1 or low.",
+              "fr": "Indice UV de 1 ou bas."
+            },
+            "index": {
+              "en": "1",
+              "fr": "1"
+            }
+          },
+          "visibility": {
+            "textSummary": {
+              "en": "Fog patches dissipating in the morning.",
+              "fr": "Nappes de brouillard se dissipant le matin."
+            },
+            "cause": "other"
+          },
+          "winds": {
+            "textSummary": {
+              "en": "Wind becoming east 20 km/h gusting to 40 in the morning then increasing to 40 gusting to 60 late in the afternoon.",
+              "fr": "Vents devenant d'est à 20 km/h avec rafales à 40 le matin puis augmentant à 40 avec rafales à 60 tard en après-midi."
+            },
+            "periods": [
+              {
+                "index": {
+                  "en": 1,
+                  "fr": 1
+                },
+                "rank": {
+                  "en": "minor",
+                  "fr": "minor"
+                },
+                "speed": {
+                  "unitType": {
+                    "en": "metric",
+                    "fr": "metric"
+                  },
+                  "units": {
+                    "en": "km/h",
+                    "fr": "km/h"
+                  },
+                  "value": {
+                    "en": 10,
+                    "fr": 10
+                  }
+                },
+                "gust": {
+                  "unitType": {
+                    "en": "metric",
+                    "fr": "metric"
+                  },
+                  "units": {
+                    "en": "km/h",
+                    "fr": "km/h"
+                  },
+                  "value": {
+                    "en": 0,
+                    "fr": 0
+                  }
+                },
+                "direction": {
+                  "en": "E",
+                  "fr": "E"
+                },
+                "bearing": {
+                  "units": {
+                    "en": "degrees",
+                    "fr": "degrees"
+                  },
+                  "value": {
+                    "en": 9,
+                    "fr": 9
+                  }
+                }
+              },
+              {
+                "index": {
+                  "en": 2,
+                  "fr": 2
+                },
+                "rank": {
+                  "en": "major",
+                  "fr": "major"
+                },
+                "speed": {
+                  "unitType": {
+                    "en": "metric",
+                    "fr": "metric"
+                  },
+                  "units": {
+                    "en": "km/h",
+                    "fr": "km/h"
+                  },
+                  "value": {
+                    "en": 20,
+                    "fr": 20
+                  }
+                },
+                "gust": {
+                  "unitType": {
+                    "en": "metric",
+                    "fr": "metric"
+                  },
+                  "units": {
+                    "en": "km/h",
+                    "fr": "km/h"
+                  },
+                  "value": {
+                    "en": 40,
+                    "fr": 40
+                  }
+                },
+                "direction": {
+                  "en": "E",
+                  "fr": "E"
+                },
+                "bearing": {
+                  "units": {
+                    "en": "degrees",
+                    "fr": "degrees"
+                  },
+                  "value": {
+                    "en": 9,
+                    "fr": 9
+                  }
+                }
+              },
+              {
+                "index": {
+                  "en": 3,
+                  "fr": 3
+                },
+                "rank": {
+                  "en": "major",
+                  "fr": "major"
+                },
+                "speed": {
+                  "unitType": {
+                    "en": "metric",
+                    "fr": "metric"
+                  },
+                  "units": {
+                    "en": "km/h",
+                    "fr": "km/h"
+                  },
+                  "value": {
+                    "en": 40,
+                    "fr": 40
+                  }
+                },
+                "gust": {
+                  "unitType": {
+                    "en": "metric",
+                    "fr": "metric"
+                  },
+                  "units": {
+                    "en": "km/h",
+                    "fr": "km/h"
+                  },
+                  "value": {
+                    "en": 60,
+                    "fr": 60
+                  }
+                },
+                "direction": {
+                  "en": "E",
+                  "fr": "E"
+                },
+                "bearing": {
+                  "units": {
+                    "en": "degrees",
+                    "fr": "degrees"
+                  },
+                  "value": {
+                    "en": 9,
+                    "fr": 9
+                  }
                 }
               }
             ]
@@ -766,19 +842,19 @@
             }
           },
           "textSummary": {
-            "en": "Rain. Low plus 4.",
-            "fr": "Pluie. Minimum plus 4."
+            "en": "Rain. Windy. Low plus 4.",
+            "fr": "Pluie. Venteux. Minimum plus 4."
           },
           "precipitation": {
             "precipPeriods": [
               {
                 "start": {
-                  "en": 73,
-                  "fr": 73
+                  "en": 49,
+                  "fr": 49
                 },
                 "end": {
-                  "en": 82,
-                  "fr": 82
+                  "en": 58,
+                  "fr": 58
                 },
                 "value": {
                   "en": "rain",
@@ -813,6 +889,118 @@
                 }
               }
             ]
+          },
+          "winds": {
+            "textSummary": {
+              "en": "Windy.",
+              "fr": "Venteux."
+            },
+            "periods": [
+              {
+                "index": {
+                  "en": 1,
+                  "fr": 1
+                },
+                "rank": {
+                  "en": "major",
+                  "fr": "major"
+                },
+                "speed": {
+                  "unitType": {
+                    "en": "metric",
+                    "fr": "metric"
+                  },
+                  "units": {
+                    "en": "km/h",
+                    "fr": "km/h"
+                  },
+                  "value": {
+                    "en": 20,
+                    "fr": 20
+                  }
+                },
+                "gust": {
+                  "unitType": {
+                    "en": "metric",
+                    "fr": "metric"
+                  },
+                  "units": {
+                    "en": "km/h",
+                    "fr": "km/h"
+                  },
+                  "value": {
+                    "en": 40,
+                    "fr": 40
+                  }
+                },
+                "direction": {
+                  "en": "E",
+                  "fr": "E"
+                },
+                "bearing": {
+                  "units": {
+                    "en": "degrees",
+                    "fr": "degrees"
+                  },
+                  "value": {
+                    "en": 9,
+                    "fr": 9
+                  }
+                }
+              },
+              {
+                "index": {
+                  "en": 2,
+                  "fr": 2
+                },
+                "rank": {
+                  "en": "major",
+                  "fr": "major"
+                },
+                "speed": {
+                  "unitType": {
+                    "en": "metric",
+                    "fr": "metric"
+                  },
+                  "units": {
+                    "en": "km/h",
+                    "fr": "km/h"
+                  },
+                  "value": {
+                    "en": 50,
+                    "fr": 50
+                  }
+                },
+                "gust": {
+                  "unitType": {
+                    "en": "metric",
+                    "fr": "metric"
+                  },
+                  "units": {
+                    "en": "km/h",
+                    "fr": "km/h"
+                  },
+                  "value": {
+                    "en": 70,
+                    "fr": 70
+                  }
+                },
+                "direction": {
+                  "en": "E",
+                  "fr": "E"
+                },
+                "bearing": {
+                  "units": {
+                    "en": "degrees",
+                    "fr": "degrees"
+                  },
+                  "value": {
+                    "en": 9,
+                    "fr": 9
+                  }
+                }
+              }
+            ]
           }
         },
         {
@@ -842,19 +1030,19 @@
             }
           },
           "textSummary": {
-            "en": "Rain. High 11.",
-            "fr": "Pluie. Maximum 11."
+            "en": "Rain. Windy. High 11.",
+            "fr": "Pluie. Venteux. Maximum 11."
           },
           "precipitation": {
             "precipPeriods": [
               {
                 "start": {
-                  "en": 82,
-                  "fr": 82
+                  "en": 58,
+                  "fr": 58
                 },
                 "end": {
-                  "en": 94,
-                  "fr": 94
+                  "en": 70,
+                  "fr": 70
                 },
                 "value": {
                   "en": "rain",
@@ -895,6 +1083,170 @@
                 "value": {
                   "en": 11,
                   "fr": 11
+                }
+              }
+            ]
+          },
+          "winds": {
+            "textSummary": {
+              "en": "Windy.",
+              "fr": "Venteux."
+            },
+            "periods": [
+              {
+                "index": {
+                  "en": 1,
+                  "fr": 1
+                },
+                "rank": {
+                  "en": "major",
+                  "fr": "major"
+                },
+                "speed": {
+                  "unitType": {
+                    "en": "metric",
+                    "fr": "metric"
+                  },
+                  "units": {
+                    "en": "km/h",
+                    "fr": "km/h"
+                  },
+                  "value": {
+                    "en": 50,
+                    "fr": 50
+                  }
+                },
+                "gust": {
+                  "unitType": {
+                    "en": "metric",
+                    "fr": "metric"
+                  },
+                  "units": {
+                    "en": "km/h",
+                    "fr": "km/h"
+                  },
+                  "value": {
+                    "en": 70,
+                    "fr": 70
+                  }
+                },
+                "direction": {
+                  "en": "E",
+                  "fr": "E"
+                },
+                "bearing": {
+                  "units": {
+                    "en": "degrees",
+                    "fr": "degrees"
+                  },
+                  "value": {
+                    "en": 9,
+                    "fr": 9
+                  }
+                }
+              },
+              {
+                "index": {
+                  "en": 2,
+                  "fr": 2
+                },
+                "rank": {
+                  "en": "major",
+                  "fr": "major"
+                },
+                "speed": {
+                  "unitType": {
+                    "en": "metric",
+                    "fr": "metric"
+                  },
+                  "units": {
+                    "en": "km/h",
+                    "fr": "km/h"
+                  },
+                  "value": {
+                    "en": 30,
+                    "fr": 30
+                  }
+                },
+                "gust": {
+                  "unitType": {
+                    "en": "metric",
+                    "fr": "metric"
+                  },
+                  "units": {
+                    "en": "km/h",
+                    "fr": "km/h"
+                  },
+                  "value": {
+                    "en": 0,
+                    "fr": 0
+                  }
+                },
+                "direction": {
+                  "en": "S",
+                  "fr": "S"
+                },
+                "bearing": {
+                  "units": {
+                    "en": "degrees",
+                    "fr": "degrees"
+                  },
+                  "value": {
+                    "en": 18,
+                    "fr": 18
+                  }
+                }
+              },
+              {
+                "index": {
+                  "en": 3,
+                  "fr": 3
+                },
+                "rank": {
+                  "en": "minor",
+                  "fr": "minor"
+                },
+                "speed": {
+                  "unitType": {
+                    "en": "metric",
+                    "fr": "metric"
+                  },
+                  "units": {
+                    "en": "km/h",
+                    "fr": "km/h"
+                  },
+                  "value": {
+                    "en": 30,
+                    "fr": 30
+                  }
+                },
+                "gust": {
+                  "unitType": {
+                    "en": "metric",
+                    "fr": "metric"
+                  },
+                  "units": {
+                    "en": "km/h",
+                    "fr": "km/h"
+                  },
+                  "value": {
+                    "en": 0,
+                    "fr": 0
+                  }
+                },
+                "direction": {
+                  "en": "SW",
+                  "fr": "SO"
+                },
+                "bearing": {
+                  "units": {
+                    "en": "degrees",
+                    "fr": "degrees"
+                  },
+                  "value": {
+                    "en": 22,
+                    "fr": 22
+                  }
                 }
               }
             ]
@@ -970,8 +1322,8 @@
         {
           "abbreviatedForecast": {
             "textSummary": {
-              "en": "Showers",
-              "fr": "Averses"
+              "en": "Rain",
+              "fr": "Pluie"
             },
             "icon": {
               "format": "gif",
@@ -980,8 +1332,8 @@
             }
           },
           "cloudPrecip": {
-            "en": "Showers.",
-            "fr": "Averses."
+            "en": "Rain.",
+            "fr": "Pluie."
           },
           "period": {
             "textForecastName": {
@@ -994,19 +1346,19 @@
             }
           },
           "textSummary": {
-            "en": "Showers. High 9.",
-            "fr": "Averses. Maximum 9."
+            "en": "Rain. High 9.",
+            "fr": "Pluie. Maximum 9."
           },
           "precipitation": {
             "precipPeriods": [
               {
                 "start": {
-                  "en": 109,
-                  "fr": 109
+                  "en": 85,
+                  "fr": 85
                 },
                 "end": {
-                  "en": 118,
-                  "fr": 118
+                  "en": 94,
+                  "fr": 94
                 },
                 "value": {
                   "en": "rain",
@@ -1015,7 +1367,16 @@
               }
             ]
           },
-          "relativeHumidity": {},
+          "relativeHumidity": {
+            "units": {
+              "en": "%",
+              "fr": "%"
+            },
+            "value": {
+              "en": 100,
+              "fr": 100
+            }
+          },
           "temperatures": {
             "textSummary": {
               "en": "High 9.",
@@ -1046,18 +1407,18 @@
         {
           "abbreviatedForecast": {
             "textSummary": {
-              "en": "Cloudy periods",
-              "fr": "Passages nuageux"
+              "en": "Chance of showers",
+              "fr": "Possibilité d'averses"
             },
             "icon": {
               "format": "gif",
-              "value": 32,
-              "url": "https://weather.gc.ca/weathericons/32.gif"
+              "value": 36,
+              "url": "https://weather.gc.ca/weathericons/36.gif"
             }
           },
           "cloudPrecip": {
-            "en": "Cloudy periods.",
-            "fr": "Passages nuageux."
+            "en": "Cloudy periods with 60 percent chance of showers.",
+            "fr": "Passages nuageux avec 60 pour cent de probabilité d'averses."
           },
           "period": {
             "textForecastName": {
@@ -1070,23 +1431,32 @@
             }
           },
           "textSummary": {
-            "en": "Cloudy periods. Low minus 4.",
-            "fr": "Passages nuageux. Minimum moins 4."
+            "en": "Cloudy periods with 60 percent chance of showers. Low zero.",
+            "fr": "Passages nuageux avec 60 pour cent de probabilité d'averses. Minimum zéro."
           },
-          "relativeHumidity": {
-            "units": {
-              "en": "%",
-              "fr": "%"
-            },
-            "value": {
-              "en": 100,
-              "fr": 100
-            }
+          "precipitation": {
+            "precipPeriods": [
+              {
+                "start": {
+                  "en": 94,
+                  "fr": 94
+                },
+                "end": {
+                  "en": 106,
+                  "fr": 106
+                },
+                "value": {
+                  "en": "rain",
+                  "fr": "pluie"
+                }
+              }
+            ]
           },
+          "relativeHumidity": {},
           "temperatures": {
             "textSummary": {
-              "en": "Low minus 4.",
-              "fr": "Minimum moins 4."
+              "en": "Low zero.",
+              "fr": "Minimum zéro."
             },
             "temperature": [
               {
@@ -1103,8 +1473,8 @@
                   "fr": "low"
                 },
                 "value": {
-                  "en": -4,
-                  "fr": -4
+                  "en": 0,
+                  "fr": 0
                 }
               }
             ]
@@ -1137,8 +1507,8 @@
             }
           },
           "textSummary": {
-            "en": "A mix of sun and cloud. High minus 1.",
-            "fr": "Alternance de soleil et de nuages. Maximum moins 1."
+            "en": "A mix of sun and cloud. High plus 1.",
+            "fr": "Alternance de soleil et de nuages. Maximum plus 1."
           },
           "relativeHumidity": {
             "units": {
@@ -1152,8 +1522,8 @@
           },
           "temperatures": {
             "textSummary": {
-              "en": "High minus 1.",
-              "fr": "Maximum moins 1."
+              "en": "High plus 1.",
+              "fr": "Maximum plus 1."
             },
             "temperature": [
               {
@@ -1170,8 +1540,8 @@
                   "fr": "high"
                 },
                 "value": {
-                  "en": -1,
-                  "fr": -1
+                  "en": 1,
+                  "fr": 1
                 }
               }
             ]
@@ -1204,8 +1574,8 @@
             }
           },
           "textSummary": {
-            "en": "Cloudy periods. Low minus 4.",
-            "fr": "Passages nuageux. Minimum moins 4."
+            "en": "Cloudy periods. Low minus 3.",
+            "fr": "Passages nuageux. Minimum moins 3."
           },
           "relativeHumidity": {
             "units": {
@@ -1213,14 +1583,14 @@
               "fr": "%"
             },
             "value": {
-              "en": 100,
-              "fr": 100
+              "en": 90,
+              "fr": 90
             }
           },
           "temperatures": {
             "textSummary": {
-              "en": "Low minus 4.",
-              "fr": "Minimum moins 4."
+              "en": "Low minus 3.",
+              "fr": "Minimum moins 3."
             },
             "temperature": [
               {
@@ -1237,8 +1607,8 @@
                   "fr": "low"
                 },
                 "value": {
-                  "en": -4,
-                  "fr": -4
+                  "en": -3,
+                  "fr": -3
                 }
               }
             ]
@@ -1280,8 +1650,8 @@
               "fr": "%"
             },
             "value": {
-              "en": 90,
-              "fr": 90
+              "en": 100,
+              "fr": 100
             }
           },
           "temperatures": {
@@ -1310,553 +1680,159 @@
               }
             ]
           }
+        },
+        {
+          "abbreviatedForecast": {
+            "textSummary": {
+              "en": "Cloudy periods",
+              "fr": "Passages nuageux"
+            },
+            "icon": {
+              "format": "gif",
+              "value": 32,
+              "url": "https://weather.gc.ca/weathericons/32.gif"
+            }
+          },
+          "cloudPrecip": {
+            "en": "Cloudy periods.",
+            "fr": "Passages nuageux."
+          },
+          "period": {
+            "textForecastName": {
+              "en": "Friday night",
+              "fr": "Vendredi soir et nuit"
+            },
+            "value": {
+              "en": "Friday night",
+              "fr": "vendredi soir et nuit"
+            }
+          },
+          "textSummary": {
+            "en": "Cloudy periods. Low minus 5.",
+            "fr": "Passages nuageux. Minimum moins 5."
+          },
+          "relativeHumidity": {
+            "units": {
+              "en": "%",
+              "fr": "%"
+            },
+            "value": {
+              "en": 100,
+              "fr": 100
+            }
+          },
+          "temperatures": {
+            "textSummary": {
+              "en": "Low minus 5.",
+              "fr": "Minimum moins 5."
+            },
+            "temperature": [
+              {
+                "unitType": {
+                  "en": "metric",
+                  "fr": "metric"
+                },
+                "units": {
+                  "en": "C",
+                  "fr": "C"
+                },
+                "class": {
+                  "en": "low",
+                  "fr": "low"
+                },
+                "value": {
+                  "en": -5,
+                  "fr": -5
+                }
+              }
+            ]
+          }
+        },
+        {
+          "abbreviatedForecast": {
+            "textSummary": {
+              "en": "A mix of sun and cloud",
+              "fr": "Alternance de soleil et de nuages"
+            },
+            "icon": {
+              "format": "gif",
+              "value": 2,
+              "url": "https://weather.gc.ca/weathericons/02.gif"
+            }
+          },
+          "cloudPrecip": {
+            "en": "A mix of sun and cloud.",
+            "fr": "Alternance de soleil et de nuages."
+          },
+          "period": {
+            "textForecastName": {
+              "en": "Saturday",
+              "fr": "Samedi"
+            },
+            "value": {
+              "en": "Saturday",
+              "fr": "samedi"
+            }
+          },
+          "textSummary": {
+            "en": "A mix of sun and cloud. High minus 1.",
+            "fr": "Alternance de soleil et de nuages. Maximum moins 1."
+          },
+          "relativeHumidity": {
+            "units": {
+              "en": "%",
+              "fr": "%"
+            },
+            "value": {
+              "en": 90,
+              "fr": 90
+            }
+          },
+          "temperatures": {
+            "textSummary": {
+              "en": "High minus 1.",
+              "fr": "Maximum moins 1."
+            },
+            "temperature": [
+              {
+                "unitType": {
+                  "en": "metric",
+                  "fr": "metric"
+                },
+                "units": {
+                  "en": "C",
+                  "fr": "C"
+                },
+                "class": {
+                  "en": "high",
+                  "fr": "high"
+                },
+                "value": {
+                  "en": -1,
+                  "fr": -1
+                }
+              }
+            ]
+          }
         }
       ]
     },
     "hourlyForecastGroup": {
       "timestamp": {
-        "en": "2026-12-27T21:16:00Z",
-        "fr": "2026-12-27T21:16:00Z"
+        "en": "2026-12-27T09:00:00Z",
+        "fr": "2026-12-27T09:00:00Z"
       },
       "hourlyForecasts": [
         {
           "condition": {
-            "en": "Mainly cloudy",
-            "fr": "Généralement nuageux"
-          },
-          "timestamp": "2026-12-27T06:00:00Z",
-          "iconCode": {
-            "format": "png",
-            "value": 33,
-            "url": "https://weather.gc.ca/weathericons/33.gif"
-          },
-          "lop": {
-            "category": {
-              "en": "Nil",
-              "fr": "Nulle"
-            },
-            "units": {
-              "en": "%",
-              "fr": "%"
-            },
-            "value": {
-              "en": 0,
-              "fr": 0
-            }
-          },
-          "temperature": {
-            "unitType": {
-              "en": "metric",
-              "fr": "metric"
-            },
-            "units": {
-              "en": "C",
-              "fr": "C"
-            },
-            "value": {
-              "en": 2,
-              "fr": 2
-            }
-          },
-          "wind": {
-            "speed": {
-              "unitType": {
-                "en": "metric",
-                "fr": "metric"
-              },
-              "units": {
-                "en": "km/h",
-                "fr": "km/h"
-              },
-              "value": {
-                "en": 20,
-                "fr": 20
-              }
-            },
-            "direction": {
-              "windDirFull": {
-                "en": "Southwest"
-              },
-              "value": {
-                "en": "SW",
-                "fr": "SO"
-              }
-            }
-          }
-        },
-        {
-          "condition": {
-            "en": "Partly cloudy",
-            "fr": "Partiellement nuageux"
-          },
-          "timestamp": "2026-12-27T07:00:00Z",
-          "iconCode": {
-            "format": "png",
-            "value": 32,
-            "url": "https://weather.gc.ca/weathericons/32.gif"
-          },
-          "lop": {
-            "category": {
-              "en": "Nil",
-              "fr": "Nulle"
-            },
-            "units": {
-              "en": "%",
-              "fr": "%"
-            },
-            "value": {
-              "en": 0,
-              "fr": 0
-            }
-          },
-          "temperature": {
-            "unitType": {
-              "en": "metric",
-              "fr": "metric"
-            },
-            "units": {
-              "en": "C",
-              "fr": "C"
-            },
-            "value": {
-              "en": 1,
-              "fr": 1
-            }
-          },
-          "wind": {
-            "speed": {
-              "unitType": {
-                "en": "metric",
-                "fr": "metric"
-              },
-              "units": {
-                "en": "km/h",
-                "fr": "km/h"
-              },
-              "value": {
-                "en": 20,
-                "fr": 20
-              }
-            },
-            "direction": {
-              "windDirFull": {
-                "en": "Southwest"
-              },
-              "value": {
-                "en": "SW",
-                "fr": "SO"
-              }
-            }
-          }
-        },
-        {
-          "condition": {
-            "en": "Partly cloudy",
-            "fr": "Partiellement nuageux"
-          },
-          "timestamp": "2026-12-27T08:00:00Z",
-          "iconCode": {
-            "format": "png",
-            "value": 32,
-            "url": "https://weather.gc.ca/weathericons/32.gif"
-          },
-          "lop": {
-            "category": {
-              "en": "Nil",
-              "fr": "Nulle"
-            },
-            "units": {
-              "en": "%",
-              "fr": "%"
-            },
-            "value": {
-              "en": 0,
-              "fr": 0
-            }
-          },
-          "temperature": {
-            "unitType": {
-              "en": "metric",
-              "fr": "metric"
-            },
-            "units": {
-              "en": "C",
-              "fr": "C"
-            },
-            "value": {
-              "en": 1,
-              "fr": 1
-            }
-          },
-          "wind": {
-            "speed": {
-              "unitType": {
-                "en": "metric",
-                "fr": "metric"
-              },
-              "units": {
-                "en": "km/h",
-                "fr": "km/h"
-              },
-              "value": {
-                "en": 20,
-                "fr": 20
-              }
-            },
-            "direction": {
-              "windDirFull": {
-                "en": "Southwest"
-              },
-              "value": {
-                "en": "SW",
-                "fr": "SO"
-              }
-            }
-          }
-        },
-        {
-          "condition": {
-            "en": "Partly cloudy",
-            "fr": "Partiellement nuageux"
-          },
-          "timestamp": "2026-12-27T09:00:00Z",
-          "iconCode": {
-            "format": "png",
-            "value": 32,
-            "url": "https://weather.gc.ca/weathericons/32.gif"
-          },
-          "lop": {
-            "category": {
-              "en": "Nil",
-              "fr": "Nulle"
-            },
-            "units": {
-              "en": "%",
-              "fr": "%"
-            },
-            "value": {
-              "en": 0,
-              "fr": 0
-            }
-          },
-          "temperature": {
-            "unitType": {
-              "en": "metric",
-              "fr": "metric"
-            },
-            "units": {
-              "en": "C",
-              "fr": "C"
-            },
-            "value": {
-              "en": 0,
-              "fr": 0
-            }
-          },
-          "wind": {
-            "speed": {
-              "unitType": {
-                "en": "metric",
-                "fr": "metric"
-              },
-              "units": {
-                "en": "km/h",
-                "fr": "km/h"
-              },
-              "value": {
-                "en": 20,
-                "fr": 20
-              }
-            },
-            "direction": {
-              "windDirFull": {
-                "en": "Southwest"
-              },
-              "value": {
-                "en": "SW",
-                "fr": "SO"
-              }
-            }
-          }
-        },
-        {
-          "condition": {
-            "en": "Partly cloudy",
-            "fr": "Partiellement nuageux"
-          },
-          "timestamp": "2026-12-27T10:00:00Z",
-          "iconCode": {
-            "format": "png",
-            "value": 32,
-            "url": "https://weather.gc.ca/weathericons/32.gif"
-          },
-          "lop": {
-            "category": {
-              "en": "Nil",
-              "fr": "Nulle"
-            },
-            "units": {
-              "en": "%",
-              "fr": "%"
-            },
-            "value": {
-              "en": 0,
-              "fr": 0
-            }
-          },
-          "temperature": {
-            "unitType": {
-              "en": "metric",
-              "fr": "metric"
-            },
-            "units": {
-              "en": "C",
-              "fr": "C"
-            },
-            "value": {
-              "en": 1,
-              "fr": 1
-            }
-          },
-          "wind": {
-            "speed": {
-              "unitType": {
-                "en": "metric",
-                "fr": "metric"
-              },
-              "units": {
-                "en": "km/h",
-                "fr": "km/h"
-              },
-              "value": {
-                "en": 20,
-                "fr": 20
-              }
-            },
-            "direction": {
-              "windDirFull": {
-                "en": "Southwest"
-              },
-              "value": {
-                "en": "SW",
-                "fr": "SO"
-              }
-            }
-          }
-        },
-        {
-          "condition": {
-            "en": "Partly cloudy",
-            "fr": "Partiellement nuageux"
-          },
-          "timestamp": "2026-12-27T11:00:00Z",
-          "iconCode": {
-            "format": "png",
-            "value": 32,
-            "url": "https://weather.gc.ca/weathericons/32.gif"
-          },
-          "lop": {
-            "category": {
-              "en": "Nil",
-              "fr": "Nulle"
-            },
-            "units": {
-              "en": "%",
-              "fr": "%"
-            },
-            "value": {
-              "en": 0,
-              "fr": 0
-            }
-          },
-          "temperature": {
-            "unitType": {
-              "en": "metric",
-              "fr": "metric"
-            },
-            "units": {
-              "en": "C",
-              "fr": "C"
-            },
-            "value": {
-              "en": 3,
-              "fr": 3
-            }
-          },
-          "wind": {
-            "speed": {
-              "unitType": {
-                "en": "metric",
-                "fr": "metric"
-              },
-              "units": {
-                "en": "km/h",
-                "fr": "km/h"
-              },
-              "value": {
-                "en": 20,
-                "fr": 20
-              }
-            },
-            "direction": {
-              "windDirFull": {
-                "en": "Southwest"
-              },
-              "value": {
-                "en": "SW",
-                "fr": "SO"
-              }
-            }
-          }
-        },
-        {
-          "condition": {
-            "en": "A mix of sun and cloud",
-            "fr": "Alternance de soleil et de nuages"
-          },
-          "timestamp": "2026-12-27T12:00:00Z",
-          "iconCode": {
-            "format": "png",
-            "value": 2,
-            "url": "https://weather.gc.ca/weathericons/02.gif"
-          },
-          "lop": {
-            "category": {
-              "en": "Nil",
-              "fr": "Nulle"
-            },
-            "units": {
-              "en": "%",
-              "fr": "%"
-            },
-            "value": {
-              "en": 0,
-              "fr": 0
-            }
-          },
-          "temperature": {
-            "unitType": {
-              "en": "metric",
-              "fr": "metric"
-            },
-            "units": {
-              "en": "C",
-              "fr": "C"
-            },
-            "value": {
-              "en": 4,
-              "fr": 4
-            }
-          },
-          "wind": {
-            "speed": {
-              "unitType": {
-                "en": "metric",
-                "fr": "metric"
-              },
-              "units": {
-                "en": "km/h",
-                "fr": "km/h"
-              },
-              "value": {
-                "en": 20,
-                "fr": 20
-              }
-            },
-            "direction": {
-              "windDirFull": {
-                "en": "Southwest"
-              },
-              "value": {
-                "en": "SW",
-                "fr": "SO"
-              }
-            }
-          }
-        },
-        {
-          "condition": {
-            "en": "A mix of sun and cloud",
-            "fr": "Alternance de soleil et de nuages"
-          },
-          "timestamp": "2026-12-27T13:00:00Z",
-          "iconCode": {
-            "format": "png",
-            "value": 2,
-            "url": "https://weather.gc.ca/weathericons/02.gif"
-          },
-          "lop": {
-            "category": {
-              "en": "Nil",
-              "fr": "Nulle"
-            },
-            "units": {
-              "en": "%",
-              "fr": "%"
-            },
-            "value": {
-              "en": 0,
-              "fr": 0
-            }
-          },
-          "temperature": {
-            "unitType": {
-              "en": "metric",
-              "fr": "metric"
-            },
-            "units": {
-              "en": "C",
-              "fr": "C"
-            },
-            "value": {
-              "en": 5,
-              "fr": 5
-            }
-          },
-          "uv": {
-            "index": {
-              "value": {
-                "en": 1,
-                "fr": 1
-              }
-            }
-          },
-          "wind": {
-            "speed": {
-              "unitType": {
-                "en": "metric",
-                "fr": "metric"
-              },
-              "units": {
-                "en": "km/h",
-                "fr": "km/h"
-              },
-              "value": {
-                "en": 20,
-                "fr": 20
-              }
-            },
-            "direction": {
-              "windDirFull": {
-                "en": "Southwest"
-              },
-              "value": {
-                "en": "SW",
-                "fr": "SO"
-              }
-            }
-          }
-        },
-        {
-          "condition": {
-            "en": "A mix of sun and cloud",
-            "fr": "Alternance de soleil et de nuages"
+            "en": "Sunny",
+            "fr": "Ensoleillé"
           },
           "timestamp": "2026-12-27T14:00:00Z",
           "iconCode": {
             "format": "png",
-            "value": 2,
-            "url": "https://weather.gc.ca/weathericons/02.gif"
+            "value": 0,
+            "url": "https://weather.gc.ca/weathericons/00.gif"
           },
           "lop": {
             "category": {
@@ -1922,14 +1898,14 @@
         },
         {
           "condition": {
-            "en": "A mix of sun and cloud",
-            "fr": "Alternance de soleil et de nuages"
+            "en": "Sunny",
+            "fr": "Ensoleillé"
           },
           "timestamp": "2026-12-27T15:00:00Z",
           "iconCode": {
             "format": "png",
-            "value": 2,
-            "url": "https://weather.gc.ca/weathericons/02.gif"
+            "value": 0,
+            "url": "https://weather.gc.ca/weathericons/00.gif"
           },
           "lop": {
             "category": {
@@ -1995,14 +1971,14 @@
         },
         {
           "condition": {
-            "en": "A mix of sun and cloud",
-            "fr": "Alternance de soleil et de nuages"
+            "en": "Sunny",
+            "fr": "Ensoleillé"
           },
           "timestamp": "2026-12-27T16:00:00Z",
           "iconCode": {
             "format": "png",
-            "value": 2,
-            "url": "https://weather.gc.ca/weathericons/02.gif"
+            "value": 0,
+            "url": "https://weather.gc.ca/weathericons/00.gif"
           },
           "lop": {
             "category": {
@@ -2404,14 +2380,14 @@
         },
         {
           "condition": {
-            "en": "A few clouds",
-            "fr": "Quelques nuages"
+            "en": "Partly cloudy",
+            "fr": "Partiellement nuageux"
           },
           "timestamp": "2026-12-27T22:00:00Z",
           "iconCode": {
             "format": "png",
-            "value": 31,
-            "url": "https://weather.gc.ca/weathericons/31.gif"
+            "value": 32,
+            "url": "https://weather.gc.ca/weathericons/32.gif"
           },
           "lop": {
             "category": {
@@ -2470,14 +2446,14 @@
         },
         {
           "condition": {
-            "en": "A few clouds",
-            "fr": "Quelques nuages"
+            "en": "Partly cloudy",
+            "fr": "Partiellement nuageux"
           },
           "timestamp": "2026-12-27T23:00:00Z",
           "iconCode": {
             "format": "png",
-            "value": 31,
-            "url": "https://weather.gc.ca/weathericons/31.gif"
+            "value": 32,
+            "url": "https://weather.gc.ca/weathericons/32.gif"
           },
           "lop": {
             "category": {
@@ -2929,10 +2905,583 @@
               }
             }
           }
+        },
+        {
+          "condition": {
+            "en": "Partly cloudy",
+            "fr": "Partiellement nuageux"
+          },
+          "timestamp": "2026-12-28T06:00:00Z",
+          "iconCode": {
+            "format": "png",
+            "value": 32,
+            "url": "https://weather.gc.ca/weathericons/32.gif"
+          },
+          "lop": {
+            "category": {
+              "en": "Nil",
+              "fr": "Nulle"
+            },
+            "units": {
+              "en": "%",
+              "fr": "%"
+            },
+            "value": {
+              "en": 0,
+              "fr": 0
+            }
+          },
+          "temperature": {
+            "unitType": {
+              "en": "metric",
+              "fr": "metric"
+            },
+            "units": {
+              "en": "C",
+              "fr": "C"
+            },
+            "value": {
+              "en": 0,
+              "fr": 0
+            }
+          },
+          "wind": {
+            "speed": {
+              "unitType": {
+                "en": "metric",
+                "fr": "metric"
+              },
+              "units": {
+                "en": "km/h",
+                "fr": "km/h"
+              },
+              "value": {
+                "en": 10,
+                "fr": 10
+              }
+            },
+            "direction": {
+              "windDirFull": {
+                "en": "Variable direction",
+                "fr": "Direction variable"
+              },
+              "value": {
+                "en": "VR",
+                "fr": "VR"
+              }
+            }
+          }
+        },
+        {
+          "condition": {
+            "en": "Partly cloudy",
+            "fr": "Partiellement nuageux"
+          },
+          "timestamp": "2026-12-28T07:00:00Z",
+          "iconCode": {
+            "format": "png",
+            "value": 32,
+            "url": "https://weather.gc.ca/weathericons/32.gif"
+          },
+          "lop": {
+            "category": {
+              "en": "Nil",
+              "fr": "Nulle"
+            },
+            "units": {
+              "en": "%",
+              "fr": "%"
+            },
+            "value": {
+              "en": 0,
+              "fr": 0
+            }
+          },
+          "temperature": {
+            "unitType": {
+              "en": "metric",
+              "fr": "metric"
+            },
+            "units": {
+              "en": "C",
+              "fr": "C"
+            },
+            "value": {
+              "en": 0,
+              "fr": 0
+            }
+          },
+          "wind": {
+            "speed": {
+              "unitType": {
+                "en": "metric",
+                "fr": "metric"
+              },
+              "units": {
+                "en": "km/h",
+                "fr": "km/h"
+              },
+              "value": {
+                "en": 10,
+                "fr": 10
+              }
+            },
+            "direction": {
+              "windDirFull": {
+                "en": "Variable direction",
+                "fr": "Direction variable"
+              },
+              "value": {
+                "en": "VR",
+                "fr": "VR"
+              }
+            }
+          }
+        },
+        {
+          "condition": {
+            "en": "Partly cloudy",
+            "fr": "Partiellement nuageux"
+          },
+          "timestamp": "2026-12-28T08:00:00Z",
+          "iconCode": {
+            "format": "png",
+            "value": 32,
+            "url": "https://weather.gc.ca/weathericons/32.gif"
+          },
+          "lop": {
+            "category": {
+              "en": "Nil",
+              "fr": "Nulle"
+            },
+            "units": {
+              "en": "%",
+              "fr": "%"
+            },
+            "value": {
+              "en": 0,
+              "fr": 0
+            }
+          },
+          "temperature": {
+            "unitType": {
+              "en": "metric",
+              "fr": "metric"
+            },
+            "units": {
+              "en": "C",
+              "fr": "C"
+            },
+            "value": {
+              "en": 0,
+              "fr": 0
+            }
+          },
+          "wind": {
+            "speed": {
+              "unitType": {
+                "en": "metric",
+                "fr": "metric"
+              },
+              "units": {
+                "en": "km/h",
+                "fr": "km/h"
+              },
+              "value": {
+                "en": 10,
+                "fr": 10
+              }
+            },
+            "direction": {
+              "windDirFull": {
+                "en": "Variable direction",
+                "fr": "Direction variable"
+              },
+              "value": {
+                "en": "VR",
+                "fr": "VR"
+              }
+            }
+          }
+        },
+        {
+          "condition": {
+            "en": "Partly cloudy",
+            "fr": "Partiellement nuageux"
+          },
+          "timestamp": "2026-12-28T09:00:00Z",
+          "iconCode": {
+            "format": "png",
+            "value": 32,
+            "url": "https://weather.gc.ca/weathericons/32.gif"
+          },
+          "lop": {
+            "category": {
+              "en": "Nil",
+              "fr": "Nulle"
+            },
+            "units": {
+              "en": "%",
+              "fr": "%"
+            },
+            "value": {
+              "en": 0,
+              "fr": 0
+            }
+          },
+          "temperature": {
+            "unitType": {
+              "en": "metric",
+              "fr": "metric"
+            },
+            "units": {
+              "en": "C",
+              "fr": "C"
+            },
+            "value": {
+              "en": 0,
+              "fr": 0
+            }
+          },
+          "wind": {
+            "speed": {
+              "unitType": {
+                "en": "metric",
+                "fr": "metric"
+              },
+              "units": {
+                "en": "km/h",
+                "fr": "km/h"
+              },
+              "value": {
+                "en": 10,
+                "fr": 10
+              }
+            },
+            "direction": {
+              "windDirFull": {
+                "en": "Variable direction",
+                "fr": "Direction variable"
+              },
+              "value": {
+                "en": "VR",
+                "fr": "VR"
+              }
+            }
+          }
+        },
+        {
+          "condition": {
+            "en": "Partly cloudy",
+            "fr": "Partiellement nuageux"
+          },
+          "timestamp": "2026-12-28T10:00:00Z",
+          "iconCode": {
+            "format": "png",
+            "value": 32,
+            "url": "https://weather.gc.ca/weathericons/32.gif"
+          },
+          "lop": {
+            "category": {
+              "en": "Nil",
+              "fr": "Nulle"
+            },
+            "units": {
+              "en": "%",
+              "fr": "%"
+            },
+            "value": {
+              "en": 0,
+              "fr": 0
+            }
+          },
+          "temperature": {
+            "unitType": {
+              "en": "metric",
+              "fr": "metric"
+            },
+            "units": {
+              "en": "C",
+              "fr": "C"
+            },
+            "value": {
+              "en": 1,
+              "fr": 1
+            }
+          },
+          "wind": {
+            "speed": {
+              "unitType": {
+                "en": "metric",
+                "fr": "metric"
+              },
+              "units": {
+                "en": "km/h",
+                "fr": "km/h"
+              },
+              "value": {
+                "en": 10,
+                "fr": 10
+              }
+            },
+            "direction": {
+              "windDirFull": {
+                "en": "East",
+                "fr": "Est"
+              },
+              "value": {
+                "en": "E",
+                "fr": "E"
+              }
+            }
+          }
+        },
+        {
+          "condition": {
+            "en": "Partly cloudy",
+            "fr": "Partiellement nuageux"
+          },
+          "timestamp": "2026-12-28T11:00:00Z",
+          "iconCode": {
+            "format": "png",
+            "value": 32,
+            "url": "https://weather.gc.ca/weathericons/32.gif"
+          },
+          "lop": {
+            "category": {
+              "en": "Nil",
+              "fr": "Nulle"
+            },
+            "units": {
+              "en": "%",
+              "fr": "%"
+            },
+            "value": {
+              "en": 0,
+              "fr": 0
+            }
+          },
+          "temperature": {
+            "unitType": {
+              "en": "metric",
+              "fr": "metric"
+            },
+            "units": {
+              "en": "C",
+              "fr": "C"
+            },
+            "value": {
+              "en": 1,
+              "fr": 1
+            }
+          },
+          "wind": {
+            "speed": {
+              "unitType": {
+                "en": "metric",
+                "fr": "metric"
+              },
+              "units": {
+                "en": "km/h",
+                "fr": "km/h"
+              },
+              "value": {
+                "en": 10,
+                "fr": 10
+              }
+            },
+            "direction": {
+              "windDirFull": {
+                "en": "East",
+                "fr": "Est"
+              },
+              "value": {
+                "en": "E",
+                "fr": "E"
+              }
+            }
+          }
+        },
+        {
+          "condition": {
+            "en": "A mix of sun and cloud",
+            "fr": "Alternance de soleil et de nuages"
+          },
+          "timestamp": "2026-12-28T12:00:00Z",
+          "iconCode": {
+            "format": "png",
+            "value": 2,
+            "url": "https://weather.gc.ca/weathericons/02.gif"
+          },
+          "lop": {
+            "category": {
+              "en": "Nil",
+              "fr": "Nulle"
+            },
+            "units": {
+              "en": "%",
+              "fr": "%"
+            },
+            "value": {
+              "en": 0,
+              "fr": 0
+            }
+          },
+          "temperature": {
+            "unitType": {
+              "en": "metric",
+              "fr": "metric"
+            },
+            "units": {
+              "en": "C",
+              "fr": "C"
+            },
+            "value": {
+              "en": 2,
+              "fr": 2
+            }
+          },
+          "wind": {
+            "speed": {
+              "unitType": {
+                "en": "metric",
+                "fr": "metric"
+              },
+              "units": {
+                "en": "km/h",
+                "fr": "km/h"
+              },
+              "value": {
+                "en": 10,
+                "fr": 10
+              }
+            },
+            "direction": {
+              "windDirFull": {
+                "en": "East",
+                "fr": "Est"
+              },
+              "value": {
+                "en": "E",
+                "fr": "E"
+              }
+            }
+          }
+        },
+        {
+          "condition": {
+            "en": "A mix of sun and cloud",
+            "fr": "Alternance de soleil et de nuages"
+          },
+          "timestamp": "2026-12-28T13:00:00Z",
+          "iconCode": {
+            "format": "png",
+            "value": 2,
+            "url": "https://weather.gc.ca/weathericons/02.gif"
+          },
+          "lop": {
+            "category": {
+              "en": "Nil",
+              "fr": "Nulle"
+            },
+            "units": {
+              "en": "%",
+              "fr": "%"
+            },
+            "value": {
+              "en": 0,
+              "fr": 0
+            }
+          },
+          "temperature": {
+            "unitType": {
+              "en": "metric",
+              "fr": "metric"
+            },
+            "units": {
+              "en": "C",
+              "fr": "C"
+            },
+            "value": {
+              "en": 3,
+              "fr": 3
+            }
+          },
+          "uv": {
+            "index": {
+              "value": {
+                "en": 1,
+                "fr": 1
+              }
+            }
+          },
+          "wind": {
+            "speed": {
+              "unitType": {
+                "en": "metric",
+                "fr": "metric"
+              },
+              "units": {
+                "en": "km/h",
+                "fr": "km/h"
+              },
+              "value": {
+                "en": 20,
+                "fr": 20
+              }
+            },
+            "direction": {
+              "windDirFull": {
+                "en": "East",
+                "fr": "Est"
+              },
+              "value": {
+                "en": "E",
+                "fr": "E"
+              }
+            },
+            "gust": {
+              "unitType": {
+                "en": "metric",
+                "fr": "metric"
+              },
+              "units": {
+                "en": "km/h",
+                "fr": "km/h"
+              },
+              "value": {
+                "en": 40,
+                "fr": 40
+              }
+            }
+          }
         }
       ]
     },
-    "warnings": [],
+    "warnings": [
+      {
+        "type": {
+          "en": "statement",
+          "fr": "statement"
+        },
+        "description": {
+          "en": "SPECIAL WEATHER STATEMENT",
+          "fr": "BULLETIN MÉTÉOROLOGIQUE SPÉCIAL"
+        },
+        "expiryTime": {
+          "en": "2026-12-28T01:00:41Z",
+          "fr": "2026-12-28T01:00:41Z"
+        },
+        "url": {
+          "en": "https://weather.gc.ca/warnings/report_e.html?ns1#38081391955888939202612270506",
+          "fr": "https://meteo.gc.ca/warnings/report_f.html?ns1#38081391955888939202612270506"
+        },
+        "eventIssue": {
+          "en": "2026-12-27T09:00:41Z",
+          "fr": "2026-12-27T09:00:41Z"
+        }
+      }
+    ],
     "riseSet": {
       "disclaimer": {
         "en": "The information provided here, for the times of the rise and set of the sun, is an estimate included as a convenience to our clients. Values shown here may differ from the official sunrise/sunset data available from (http://hia-iha.nrc-cnrc.gc.ca/sunrise_e.html)",
