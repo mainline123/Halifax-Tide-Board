@@ -1,12 +1,17 @@
+
 name: Update Halifax Tide and Weather Board
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: '15 */6 * * *'
+    - cron: '7,22,37,52 * * * *'
 
 permissions:
   contents: write
+
+concurrency:
+  group: halifax-tide-weather
+  cancel-in-progress: false
 
 jobs:
   update-data:
